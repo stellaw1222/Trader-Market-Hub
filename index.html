@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TraderMarket News Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pagination.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="js/language.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1 data-i18n="site_title">TraderMarket News Hub</h1>
+                <p data-i18n="site_subtitle">Professional Trading News Platform</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active" data-i18n="nav_home">Home</a></li>
+                    <li><a href="categories.html" data-i18n="nav_categories">News Categories</a></li>
+                    <li><a href="weekly.html" data-i18n="nav_weekly">Weekly Top 10</a></li>
+                    <li><a href="glossary.html" data-i18n="nav_glossary">Trading Terms</a></li>
+                    <li><a href="workflow.html" data-i18n="nav_workflow">Trading Workflow</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About</a></li>
+                </ul>
+            </nav>
+            <div class="language-selector">
+                <span data-i18n="language">Language</span>:
+                <a href="#" class="lang-option" data-lang="zh" data-i18n="lang_zh">Chinese</a> |
+                <a href="#" class="lang-option" data-lang="en" data-i18n="lang_en">English</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2 data-i18n="hero_title">Real-time Market News Hub</h2>
+            <p data-i18n="hero_subtitle">Auto-aggregated, categorized, and intelligently analyzed for efficient market insights</p>
+            
+        </div>
+    </section>
+
+    <section class="news-highlights">
+        <div class="container">
+            <h2 data-i18n="highlights_title">Market Highlights</h2>
+            
+            <!-- 新闻统计 -->
+            <div id="news-stats" class="news-stats"></div>
+            
+            <!-- 实时更新指示器已移除 -->
+            
+            <div class="news-grid" id="highlights-container">
+                <!-- 新闻内容将通过JavaScript动态加载 -->
+                <div class="news-card loading">
+                    <div class="shimmer"></div>
+                </div>
+                <div class="news-card loading">
+                    <div class="shimmer"></div>
+                </div>
+                <div class="news-card loading">
+                    <div class="shimmer"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <h2 data-i18n="categories_title">News Categories</h2>
+            <div class="category-grid">
+                <a href="categories.html?cat=macro" class="category-card">
+                    <i class="fas fa-globe"></i>
+                    <h3 data-i18n="macro_title">Macroeconomics</h3>
+                    <p data-i18n="macro_desc">Global economic trends and policy developments</p>
+                </a>
+                <a href="categories.html?cat=monetary" class="category-card">
+                    <i class="fas fa-university"></i>
+                    <h3 data-i18n="monetary_title">Monetary Policy</h3>
+                    <p data-i18n="monetary_desc">Central bank decisions and interest rates</p>
+                </a>
+                <a href="categories.html?cat=commodities" class="category-card">
+                    <i class="fas fa-oil-can"></i>
+                    <h3 data-i18n="commodities_title">Commodities</h3>
+                    <p data-i18n="commodities_desc">Energy, metals, and agriculture markets</p>
+                </a>
+                <a href="categories.html?cat=crypto" class="category-card">
+                    <i class="fab fa-bitcoin"></i>
+                    <h3 data-i18n="crypto_title">Cryptocurrencies</h3>
+                    <p data-i18n="crypto_desc">Digital assets and blockchain developments</p>
+                </a>
+                <a href="categories.html?cat=stocks" class="category-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3 data-i18n="stocks_title">Stocks</h3>
+                    <p data-i18n="stocks_desc">Equity markets, earnings, and sector movements</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="learning-resources">
+        <div class="container">
+            <h2 data-i18n="learning_resources_title">Trader Learning Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <i class="fas fa-book"></i>
+                    <h3 data-i18n="weekly_review_title">Weekly Market Review</h3>
+                    <p data-i18n="weekly_review_desc">Top 10 key news with expert insights</p>
+                    <a href="weekly.html" class="btn" data-i18n="view_details">View Details</a>
+                </div>
+                <div class="resource-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3 data-i18n="glossary_title">Trading Terms Glossary</h3>
+                    <p data-i18n="glossary_desc">Explanations of FOMC, QT, yield curve, etc.</p>
+                    <a href="glossary.html" class="btn" data-i18n="view_details">View Details</a>
+                </div>
+                <div class="resource-card">
+                    <i class="fas fa-tasks"></i>
+                    <h3 data-i18n="workflow_title">Trader Daily Workflow</h3>
+                    <p data-i18n="workflow_desc">How professional traders efficiently read market information</p>
+                    <a href="workflow.html" class="btn" data-i18n="view_details">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3 data-i18n="about_title">About TraderMarket News Hub</h3>
+                    <p data-i18n="about_desc">A learning platform for aspiring traders to efficiently read market news like professionals</p>
+                </div>
+                <div class="footer-links">
+                    <h3 data-i18n="quick_links">Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="categories.html" data-i18n="nav_categories">News Categories</a></li>
+                        <li><a href="weekly.html" data-i18n="nav_weekly">Weekly Top 10</a></li>
+                        <li><a href="glossary.html" data-i18n="nav_glossary">Trading Terms</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3 data-i18n="contact_us">Contact Us</h3>
+                    <p data-i18n="email">Email: stella_lala04@163.com</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">&copy; 2025 TraderMarket News Hub. Author: Siyi Wang. Version: v1.0</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/news-generator.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/i18n.js"></script>
+    <script>
+        // 初始化应用
+        document.addEventListener('DOMContentLoaded', function() {
+            // 初始化新闻数据
+            initializeNewsData();
+            
+            // 启动实时更新
+            newsManager.startRealTimeUpdates();
+            
+            // 初始化国际化
+            if (window.i18n && typeof window.i18n.init === 'function') {
+                window.i18n.init();
+            }
+        });
+    </script>
+</body>
+</html>

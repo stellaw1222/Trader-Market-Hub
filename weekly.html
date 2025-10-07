@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Top 10 - TraderMarket News Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="js/language.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1 data-i18n="site_title">TraderMarket News Hub</h1>
+                <p data-i18n="site_subtitle">Professional Trading News Platform</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="categories.html" data-i18n="nav_categories">News Categories</a></li>
+                    <li><a href="weekly.html" class="active" data-i18n="nav_weekly">Weekly Top 10</a></li>
+                    <li><a href="glossary.html" data-i18n="nav_glossary">Trading Terms</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                </ul>
+            </nav>
+            <div class="language-selector">
+                <span data-i18n="language">Language</span>:
+                <a href="#" class="lang-option" data-lang="zh" data-i18n="lang_zh">Chinese</a> |
+                <a href="#" class="lang-option" data-lang="en" data-i18n="lang_en">English</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="weekly-top">
+        <div class="container">
+            <h2 data-i18n="weekly_top_title">This Week's Top 10 Market News</h2>
+            <p class="weekly-date" data-i18n="weekly_date">Oct 1, 2025 - Oct 7, 2025</p>
+            
+            <div class="weekly-list" id="weekly-news-container">
+                <!-- 每周Top10新闻将通过JavaScript动态加载 -->
+                <div class="weekly-item">
+                    <div class="weekly-rank">1</div>
+                    <div class="weekly-content">
+                        <h3 data-i18n="news_1_title">Fed delivers first rate cut this year, larger than expected</h3>
+                        <p class="weekly-summary" data-i18n="news_1_summary">The Fed cut rates by 50 bps, exceeding the widely expected 25 bps, marking the first post‑pandemic rate cut.</p>
+                        <div class="weekly-importance"><span data-i18n="importance">Importance</span>: ★★★★★</div>
+                        <div class="weekly-analysis">
+                            <h4 data-i18n="trader_analysis">Trader Analysis:</h4>
+                            <p data-i18n="news_1_analysis">This suggests the Fed is more concerned about economic slowdown than inflation, potentially starting a new easing cycle. Bullish for equities and bonds; the dollar index fell. Traders should watch upcoming Fed speeches for additional policy clues.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="weekly-item">
+                    <div class="weekly-rank">2</div>
+                    <div class="weekly-content">
+                        <h3 data-i18n="news_2_title">OPEC+ announces output increases; oil prices drop sharply</h3>
+                        <p class="weekly-summary" data-i18n="news_2_summary">OPEC+ agreed to gradually raise crude output over the next three months; WTI fell 8%.</p>
+                        <div class="weekly-importance"><span data-i18n="importance">Importance</span>: ★★★★</div>
+                        <div class="weekly-analysis">
+                            <h4 data-i18n="trader_analysis">Trader Analysis:</h4>
+                            <p data-i18n="news_2_analysis">This may ease global inflation, benefiting consumers and importers. Energy stocks face short‑term pressure, while airlines and transport benefit. Traders should monitor execution by Saudi Arabia and Russia, and changes in U.S. shale output.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="weekly-item">
+                    <div class="weekly-rank">3</div>
+                    <div class="weekly-content">
+                        <h3 data-i18n="news_3_title">China unveils new stimulus package; equities rally</h3>
+                        <p class="weekly-summary" data-i18n="news_3_summary">The government announced fresh fiscal stimulus, including infrastructure spending and consumption subsidies; the Shanghai Composite rose 3.2%.</p>
+                        <div class="weekly-importance"><span data-i18n="importance">Importance</span>: ★★★★</div>
+                        <div class="weekly-analysis">
+                            <h4 data-i18n="trader_analysis">Trader Analysis:</h4>
+                            <p data-i18n="news_3_analysis">As the world's second‑largest economy, China's stimulus has significant global impact. It may boost demand for commodities like copper and iron ore. Asian equities and emerging markets may benefit, while the dollar could face some pressure.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="weekly-archive">
+        <div class="container">
+            <h2 data-i18n="archive_title">Weekly Archive</h2>
+            <div class="archive-list">
+                <a href="#" class="archive-item" data-i18n="archive_week_4">September 2025 Week 4</a>
+                <a href="#" class="archive-item" data-i18n="archive_week_3">September 2025 Week 3</a>
+                <a href="#" class="archive-item" data-i18n="archive_week_2">September 2025 Week 2</a>
+                <a href="#" class="archive-item" data-i18n="archive_week_1">September 2025 Week 1</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3 data-i18n="footer_about_title">About TraderMarket News Hub</h3>
+                    <p data-i18n="footer_about_desc">A learning platform for aspiring traders to efficiently read market news like professionals</p>
+                </div>
+                <div class="footer-links">
+                    <h3 data-i18n="footer_links_title">Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="categories.html" data-i18n="nav_categories">News Categories</a></li>
+                        <li><a href="weekly.html" data-i18n="nav_weekly">Weekly Top 10</a></li>
+                        <li><a href="glossary.html" data-i18n="nav_glossary">Trading Terms</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3 data-i18n="footer_contact_title">Contact Us</h3>
+                    <p><span data-i18n="footer_email">Email</span>: stella_lala04@163.com</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_copyright">&copy; 2025 TraderMarket News Hub. Author: Siyi Wang. Version: v1.0</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/weekly.js"></script>
+</body>
+</html>

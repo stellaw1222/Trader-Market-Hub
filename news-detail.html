@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Details - TraderMarket News Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- 头部不重复加载脚本，统一在底部加载 -->
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1 data-i18n="site_title">TraderMarket News Hub</h1>
+                <p id="site-slogan" data-i18n="site_subtitle">Professional Trading News Platform</p>
+            </div>
+            <nav>
+                <ul id="main-nav">
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="categories.html" data-i18n="nav_categories">News Categories</a></li>
+                    <li><a href="weekly.html" data-i18n="nav_weekly">Weekly Top 10</a></li>
+                    <li><a href="glossary.html" data-i18n="nav_glossary">Trading Terms</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                </ul>
+            </nav>
+            <div class="language-switcher">
+                <button id="lang-zh" class="lang-btn active" data-i18n="lang_zh">Chinese</button>
+                <button id="lang-en" class="lang-btn" data-i18n="lang_en">English</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="news-detail">
+        <div class="container">
+            <div class="news-detail-content" id="news-detail-container">
+                <!-- 新闻详情内容将通过JavaScript动态加载 -->
+                <div class="loading-container">
+                    <div class="shimmer-detail"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="related-news">
+        <div class="container">
+            <h2 id="related-news-title" data-i18n="related_news_title">Related News</h2>
+            <div class="news-grid" id="related-news-container">
+                <!-- 相关新闻将通过JavaScript动态加载 -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3 data-i18n="about_title">About TraderMarket News Hub</h3>
+                    <p data-i18n="about_desc">A learning platform for aspiring traders to efficiently read market news like professionals</p>
+                </div>
+                <div class="footer-links">
+                    <h3 data-i18n="quick_links">Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                        <li><a href="categories.html" data-i18n="nav_categories">News Categories</a></li>
+                        <li><a href="weekly.html" data-i18n="nav_weekly">Weekly Top 10</a></li>
+                        <li><a href="glossary.html" data-i18n="nav_glossary">Trading Terms</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3 data-i18n="contact_us">Contact Us</h3>
+                    <p data-i18n="email">Email: stella_lala04@163.com</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">&copy; 2025 TraderMarket News Hub. Author: Siyi Wang. Version: v1.0</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/news-generator.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/news-detail.js"></script>
+</body>
+</html>
