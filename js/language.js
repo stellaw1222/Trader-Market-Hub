@@ -386,23 +386,27 @@ function switchLanguage(lang) {
 
 // 更新导航链接，添加语言参数
 function updateNavigationLinks(lang) {
+    // 使用当前页面 URL 作为基准，保留 GitHub Pages 的子路径（如 /<repo>/...）
+    const baseHref = window.location.href;
+
     // 更新导航菜单链接
     const navLinks = document.querySelectorAll('nav a, .category-card');
     navLinks.forEach(link => {
         const href = link.getAttribute('href');
         if (href && !href.startsWith('#') && !href.startsWith('mailto:')) {
-            const url = new URL(href, window.location.origin);
+            const url = new URL(href, baseHref);
             url.searchParams.set('lang', lang);
+            // 仅设置路径和查询，避免误改域名；同时保留仓库子路径
             link.setAttribute('href', url.pathname + url.search);
         }
     });
     
-    // 更新新闻卡片链接（如果存在）
+    // 更新新闻卡片详情链接（如果存在）
     const newsLinks = document.querySelectorAll('.news-card a, a[href*="news-detail.html"]');
     newsLinks.forEach(link => {
         const href = link.getAttribute('href');
         if (href && href.includes('news-detail.html')) {
-            const url = new URL(href, window.location.origin);
+            const url = new URL(href, baseHref);
             url.searchParams.set('lang', lang);
             link.setAttribute('href', url.pathname + url.search);
         }
